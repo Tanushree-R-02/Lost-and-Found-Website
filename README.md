@@ -89,8 +89,8 @@ Lost items on campus are usually tracked through notice boards and word of mouth
 
 | Role | Email | Password |
 |---|---|---|
-| Student | student@example.com | demo |
-| Admin | admin@example.com | demo-admin |
+| Student | test@gmail.com | 12345 |
+| Admin | lfstu@gmail.com| lfstu123 |
 
 To rebuild it after changing the code (PowerShell, inside `frontend`):
 
