@@ -4,6 +4,17 @@
 
 **A campus web app that helps students report, find and claim lost belongings.**
 
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://tanushree-r-02.github.io/Lost-and-Found-Website/)
+
+**Explore the live demonstration of Stella Maris Lost & Found Connect!**
+
+[🌐 Open Live Demo](https://tanushree-r-02.github.io/Lost-and-Found-Website/)
+
+
+
+
+
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-API-777BB4?logo=php&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
